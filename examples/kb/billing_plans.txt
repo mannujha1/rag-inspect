@@ -1,0 +1,9 @@
+Acme Cloud Billing and Rate Limits
+
+1. Subscription Tiers
+The Pro plan is priced at $49 per user per month, billed annually.
+Enterprise pricing is custom based on committed cluster capacity.
+
+2. API Rate Limits
+Pro tier workspaces allow up to 1,000 API requests per minute.
+Enterprise tier workspaces allow up to 10,000 API requests per minute.

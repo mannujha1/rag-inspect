@@ -1,0 +1,2 @@
+[console_scripts]
+rag-inspect = rag_inspect.cli:main

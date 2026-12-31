@@ -1,0 +1,14 @@
+Acme Cloud Enterprise Service Level Agreement (SLA)
+
+1. Uptime Guarantee
+Acme Cloud guarantees 99.9% monthly uptime for all Enterprise production clusters.
+Standard tier workspaces are covered by a 99.5% monthly uptime target.
+
+2. Support Response Times
+Enterprise tier support tickets are answered within 4 hours by a dedicated engineering team.
+Standard tier support tickets are answered within 24 business hours.
+Enterprise customers also receive 24/7 phone escalation for severity-1 production incidents.
+
+3. Refund Policy
+Customers may request a full refund within 30 days of initial subscription purchase.
+Annual enterprise contracts are non-refundable after the 30-day evaluation window.
