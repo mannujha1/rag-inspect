@@ -1,0 +1,11 @@
+Acme Cloud Security and Compliance Overview
+
+1. Encryption
+All customer data is encrypted at rest using AES-256 and in transit using TLS 1.3.
+
+2. Certifications and Access Control
+Acme Cloud is SOC 2 Type II certified and supports SAML 2.0 Single Sign-On (SSO).
+Role-based access control (RBAC) is available on all paid plans.
+
+3. Audit Logging
+Security and access audit logs are retained for 365 days for Enterprise accounts.

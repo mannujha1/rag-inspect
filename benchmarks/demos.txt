@@ -1,0 +1,28 @@
+# RAG-Bench Demo Dataset
+
+This dataset contains three simple questions to test basic RAG performance.
+
+## Document 1
+**source:** doc1.txt
+**content:** 
+RAG stands for Retrieval-Augmented Generation. It is a technique that combines information retrieval with language generation models. The approach uses retrieval mechanisms to fetch relevant documents from a knowledge base, then passes them to a large language model for generating responses. This method improves the accuracy of answers by grounding the generation in factual retrieved content rather than relying solely on pre-trained knowledge.
+
+## Document 2  
+**source:** doc2.txt
+**content:**
+Retrieval-Augmented Generation (RAG) is a method that combines information retrieval with generative language models. The technique uses retrieval to fetch context from documents, then passes this context to a generation model for producing answers. RAG improves accuracy by grounding responses in factual retrieved content instead of relying on pre-trained knowledge alone.
+
+## Question 1
+What is the full form of RAG?
+
+Answer: RAG stands for Retrieval-Augmented Generation.
+
+## Question 2
+How does RAG improve answer accuracy?
+
+Answer: By using retrieval to fetch relevant documents and passing them to a generation model, RAG grounds answers in factual content rather than relying solely on pre-trained knowledge.
+
+## Question 3
+What is the main technique used in RAG?
+
+Answer: The approach combines information retrieval with language generation models, fetching relevant documents from a knowledge base and using them for response generation.

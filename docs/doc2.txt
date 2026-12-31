@@ -1,0 +1,60 @@
+Vector databases are specialized data stores designed to handle high-dimensional
+vector embeddings produced by machine learning models. In the context of RAG
+systems, vector databases serve as the memory layer that stores document
+embeddings and enables fast similarity search at scale.
+
+Popular vector database solutions include:
+
+- FAISS (Facebook AI Similarity Search): An open-source library developed by
+  Meta for efficient similarity search and clustering of dense vectors. FAISS
+  supports multiple indexing strategies including IVF (Inverted File Index) and
+  HNSW (Hierarchical Navigable Small World) graphs.
+
+- Pinecone: A fully managed cloud vector database that offers automatic scaling,
+  replication, and metadata filtering. Pinecone uses a proprietary indexing
+  algorithm optimized for low-latency nearest-neighbor search.
+
+- Weaviate: An open-source vector database that combines vector search with
+  traditional graph-based relationships. It supports hybrid search combining
+  vector similarity with keyword-based BM25 retrieval.
+
+- Chroma: A lightweight, embeddable vector database designed for AI
+  applications. Chroma supports in-memory storage for development and can
+  persist data to disk for production use.
+
+Embedding models play a critical role in RAG retrieval quality. Common embedding
+models include:
+
+- text-embedding-ada-002 (OpenAI): Produces 1,536-dimensional embeddings with
+  strong performance across diverse document types.
+- sentence-transformers/all-MiniLM-L6-v2: An open-source model producing
+  384-dimensional embeddings, suitable for local deployment.
+- BGE (BAAI General Embedding): A family of embeddings developed by the
+  Beijing Academy of Artificial Intelligence, available in multiple sizes.
+
+The retrieval process typically involves:
+1. Chunking: Documents are split into smaller segments (typically 256–1,024
+   tokens) to fit within the embedding model's context window.
+2. Embedding: Each chunk is passed through the embedding model to produce a
+   vector representation.
+3. Indexing: Vectors are stored in the vector database with optional metadata
+   tags for filtering.
+4. Query Encoding: User queries are embedded using the same model.
+5. Similarity Search: The database returns the top-k most similar vectors
+   using cosine similarity or dot product scoring.
+
+Chunking strategies affect retrieval quality:
+- Fixed-size chunking: Splits documents by token count, which may break
+  semantic boundaries.
+- Semantic chunking: Uses sentence boundaries or paragraph breaks to preserve
+  meaning.
+- Overlapping chunking: Adds overlap between chunks to prevent information
+  loss at boundaries.
+
+Retrieval evaluation metrics:
+- Precision@k: Proportion of relevant documents in the top-k results.
+- Recall@k: Proportion of all relevant documents found in the top-k results.
+- Mean Reciprocal Rank (MRR): Average of the reciprocal ranks of the first
+  relevant document in each result set.
+- Normalized Discounted Cumulative Gain (NDCG): Measures ranking quality
+  by discounting lower-ranked relevant documents.

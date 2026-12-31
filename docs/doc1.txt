@@ -1,0 +1,54 @@
+Retrieval-Augmented Generation (RAG) is an artificial intelligence framework that
+improves the accuracy and reliability of generative language models by combining
+them with information retrieval techniques. The RAG architecture was introduced
+by Meta AI (formerly Facebook) in 2020 as a way to reduce hallucinations in
+large language models.
+
+The RAG pipeline consists of three main stages:
+
+1. Indexing Stage: During this phase, a knowledge base — typically a collection
+of documents, articles, or databases — is processed and converted into vector
+embeddings using an embedding model. These embeddings are then stored in a
+vector database such as FAISS, Pinecone, or Weaviate for efficient similarity
+search.
+
+2. Retrieval Stage: When a user submits a query, the system first encodes the
+query into the same embedding space using the embedding model. It then performs
+a similarity search against the vector database to retrieve the most relevant
+documents or document chunks. The number of retrieved documents is controlled
+by a hyperparameter called k (commonly set between 3 and 10).
+
+3. Generation Stage: The retrieved documents are concatenated with the original
+query and passed to a generative language model (such as GPT-3.5, GPT-4, or
+open-source models like Llama 2). The language model uses the retrieved context
+to generate a grounded, factually accurate response.
+
+Key advantages of RAG include:
+- Reduced hallucination: By grounding responses in retrieved evidence, RAG
+  significantly reduces the rate of fabricated or incorrect information.
+- Up-to-date knowledge: Unlike fine-tuned models whose knowledge is fixed at
+  training time, RAG systems can access the latest information from their
+  knowledge base without retraining.
+- Traceability: Retrieved documents provide a citation trail, allowing users
+  to verify the source of generated claims.
+
+Common challenges in RAG systems:
+- Retrieval quality depends heavily on the embedding model and the quality of
+  the source documents. Poor embeddings lead to irrelevant retrieval, which
+  cascades into poor generation.
+- Context window limits: Most language models have a maximum context length
+  (e.g., 4,096 or 8,192 tokens). When retrieved documents exceed this limit,
+  important information may be truncated.
+- Latency: RAG adds retrieval overhead to the inference pipeline, increasing
+  end-to-end response time compared to pure generation.
+
+Evaluation metrics for RAG systems include:
+- Faithfulness: Measures whether the generated response is consistent with the
+  retrieved context. A response is faithful if all its claims can be traced to
+  the retrieved documents.
+- Answer Relevance: Measures how well the generated response addresses the
+  original query.
+- Context Precision: Measures the proportion of relevant information in the
+  retrieved documents.
+- Context Recall: Measures the extent to which the retrieved documents contain
+  all the information needed to answer the query.
